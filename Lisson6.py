@@ -1,7 +1,7 @@
 
 import telebot
 
-bot = telebot.TeleBot("8707420319:AAF6rcHcPidCJcL837em7DE4Gagqzstgl60")
+bot = telebot.TeleBot("")
 
 @bot.message_handler(commands=['sarterovka'])
 def send_mem(message):
